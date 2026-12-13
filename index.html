@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- High Security Meta Headers -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; script-src 'self' 'unsafe-inline'; frame-src https://www.google.com https://maps.google.com; connect-src 'self';" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="X-Frame-Options" content="DENY" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+
+  <!-- Basic Title & Description -->
+  <title>Manav Seva Medical, Sargasan | 16% to 85% Discount on Medicine in Gandhinagar</title>
+  <meta name="description" content="Manav Seva Medical, Sargasan, Gandhinagar - દરેક પ્રકારની દવાઓ પર 16% થી 85% સુધીનું ભારે ડિસ્કાઉન્ટ. WhatsApp પર પ્રિસ્ક્રિપ્શન મોકલીને દવા ઓર્ડર કરો." />
+
+  <!-- Google Fonts (Noto Sans Gujarati + Plus Jakarta Sans) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Gujarati:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --primary: #0d47a1;      /* Deep Medical Trust Blue */
+      --primary-dark: #082f6e;
+      --accent: #e53935;       /* Medical Cross Red */
+      --accent-light: #ffebee;
+      --green: #16a34a;        /* WhatsApp / Savings Green */
+      --green-dark: #15803d;
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --border: #e2e8f0;
+      --shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+      --radius: 16px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', 'Noto Sans Gujarati', sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* Top Announcement Strip */
+    .top-strip {
+      background: linear-gradient(90deg, var(--primary-dark), var(--primary));
+      color: #ffffff;
+      text-align: center;
+      padding: 8px 16px;
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.2px;
+    }
+
+    .top-strip span {
+      background: var(--accent);
+      padding: 2px 8px;
+      border-radius: 999px;
+      margin-right: 6px;
+      font-size: 0.78rem;
+    }
+
+    /* Navbar */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-container {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 12px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      text-decoration: none;
+      color: var(--text);
+    }
+
+    .brand-logo {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 2px solid var(--primary);
+      background: #fff;
+      flex-shrink: 0;
+    }
+
+    .brand-text h1 {
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .brand-text p {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 22px;
+      align-items: center;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: var(--text);
+      font-weight: 600;
+      font-size: 0.92rem;
+      transition: color 0.2s;
+    }
+
+    nav a:hover {
+      color: var(--primary);
+    }
+
+    .nav-cta {
+      background: var(--green);
+      color: #fff !important;
+      padding: 10px 18px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.88rem;
+      box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
+      transition: transform 0.2s, background 0.2s;
+    }
+
+    .nav-cta:hover {
+      background: var(--green-dark);
+      transform: translateY(-1px);
+    }
+
+    .menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 12px;
+      font-size: 1.25rem;
+      cursor: pointer;
+      color: var(--primary);
+    }
+
+    /* Hero Section */
+    .hero {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 40px 20px 50px;
+      display: grid;
+      grid-template-columns: 1.15fr 0.85fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .badge-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-light);
+      color: var(--accent);
+      border: 1px solid #ffcdd2;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-bottom: 16px;
+    }
+
+    .hero h2 {
+      font-size: 2.35rem;
+      font-weight: 800;
+      line-height: 1.25;
+      color: var(--text);
+      margin-bottom: 14px;
+    }
+
+    .hero h2 span {
+      color: var(--primary);
+    }
+
+    .discount-highlight {
+      background: linear-gradient(135deg, #fff5f5 0%, #eff6ff 100%);
+      border-left: 5px solid var(--accent);
+      padding: 16px 20px;
+      border-radius: 12px;
+      margin: 18px 0 24px;
+    }
+
+    .discount-highlight strong {
+      display: block;
+      font-size: 1.35rem;
+      color: var(--accent);
+      font-weight: 800;
+    }
+
+    .discount-highlight p {
+      font-size: 0.95rem;
+      color: var(--muted);
+      margin-top: 4px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 14px 24px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.98rem;
+      text-decoration: none;
+      cursor: pointer;
+      border: none;
+      transition: all 0.2s;
+    }
+
+    .btn-whatsapp {
+      background: var(--green);
+      color: #fff;
+      box-shadow: 0 8px 20px rgba(22, 163, 74, 0.25);
+    }
+
+    .btn-whatsapp:hover {
+      background: var(--green-dark);
+      transform: translateY(-2px);
+    }
+
+    .btn-call {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .btn-call:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+    }
+
+    /* Quick Order Card */
+    .order-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .order-card h3 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      margin-bottom: 6px;
+    }
+
+    .order-card p {
+      font-size: 0.88rem;
+      color: var(--muted);
+      margin-bottom: 18px;
+    }
+
+    .form-group {
+      margin-bottom: 14px;
+    }
+
+    .form-group label {
+      display: block;
+      font-size: 0.85rem;
+      font-weight: 700;
+      margin-bottom: 6px;
+      color: var(--text);
+    }
+
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 12px 14px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-family: inherit;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--primary);
+    }
+
+    /* Sections Common */
+    section {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 44px 20px;
+    }
+
+    .section-header {
+      text-align: center;
+      max-width: 680px;
+      margin: 0 auto 32px;
+    }
+
+    .section-header h2 {
+      font-size: 1.85rem;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 8px;
+    }
+
+    .section-header p {
+      color: var(--muted);
+      font-size: 0.98rem;
+    }
+
+    /* Trust Strip */
+    .trust-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+
+    .trust-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+    }
+
+    .trust-box .icon {
+      font-size: 1.8rem;
+      margin-bottom: 8px;
+    }
+
+    .trust-box h4 {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--text);
+      margin-bottom: 4px;
+    }
+
+    .trust-box p {
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* Real Bill Savings Showcase */
+    .bill-card {
+      background: linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%);
+      border: 2px solid #bbf7d0;
+      border-radius: var(--radius);
+      padding: 28px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      align-items: center;
+      box-shadow: var(--shadow);
+    }
+
+    .bill-table {
+      width: 100%;
+      border-collapse: collapse;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+
+    .bill-table th, .bill-table td {
+      padding: 12px 14px;
+      text-align: left;
+      border-bottom: 1px solid var(--border);
+      font-size: 0.92rem;
+    }
+
+    .bill-table th {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .bill-table tr.highlight-row {
+      background: #dcfce7;
+      font-weight: 800;
+      color: var(--green-dark);
+    }
+
+    /* Medicine Categories */
+    .cat-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .cat-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 22px;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .cat-card:hover {
+      transform: translateY(-4px);
+      box-shadow: var(--shadow);
+      border-color: #93c5fd;
+    }
+
+    .cat-card h3 {
+      font-size: 1.1rem;
+      color: var(--primary);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .cat-card p {
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Social & Video Section */
+    .social-banner {
+      background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+      color: #fff;
+      border-radius: var(--radius);
+      padding: 32px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .social-banner h3 {
+      font-size: 1.5rem;
+      margin-bottom: 6px;
+    }
+
+    .social-banner p {
+      opacity: 0.9;
+      font-size: 0.95rem;
+    }
+
+    .btn-insta {
+      background: #ffffff;
+      color: var(--primary);
+      padding: 13px 24px;
+      border-radius: 12px;
+      font-weight: 800;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Contact & Map */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 24px;
+    }
+
+    .info-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 26px;
+      box-shadow: var(--shadow);
+    }
+
+    .info-item {
+      margin-bottom: 18px;
+    }
+
+    .info-item strong {
+      display: block;
+      color: var(--primary);
+      font-size: 0.92rem;
+      margin-bottom: 4px;
+    }
+
+    .info-item p, .info-item a {
+      color: var(--text);
+      font-size: 0.98rem;
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 100%;
+      min-height: 320px;
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+    }
+
+    /* Floating WhatsApp Button */
+    .floating-wa {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background: var(--green);
+      color: #fff;
+      padding: 13px 20px;
+      border-radius: 999px;
+      font-weight: 800;
+      font-size: 0.92rem;
+      text-decoration: none;
+      box-shadow: 0 10px 25px rgba(22, 163, 74, 0.4);
+      z-index: 999;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    /* Footer */
+    footer {
+      background: #0f172a;
+      color: #cbd5e1;
+      text-align: center;
+      padding: 28px 20px;
+      margin-top: 40px;
+      font-size: 0.88rem;
+    }
+
+    footer strong {
+      color: #fff;
+    }
+
+    /* Responsive Media Queries */
+    @media (max-width: 960px) {
+      .hero, .bill-card, .contact-grid {
+        grid-template-columns: 1fr;
+      }
+      .trust-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .cat-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero h2 {
+        font-size: 1.9rem;
+      }
+    }
+
+    @media (max-width: 680px) {
+      nav ul {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        top: 76px;
+        left: 0;
+        width: 100%;
+        background: #fff;
+        padding: 20px;
+        border-bottom: 1px solid var(--border);
+        box-shadow: var(--shadow);
+      }
+      nav ul.active {
+        display: flex;
+      }
+      .menu-btn {
+        display: block;
+      }
+      .trust-grid, .cat-grid {
+        grid-template-columns: 1fr;
+      }
+      .hero-actions .btn {
+        width: 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Top Strip -->
+  <div class="top-strip">
+    <span>ખાસ ઓફર</span> દરેક પ્રકારની દવાઓ પર <strong>16% થી 85% સુધીનું ભારે ડિસ્કાઉન્ટ</strong> • સરગાસણ, ગાંધીનગર
+  </div>
+
+  <!-- Header / Navigation -->
+  <header>
+    <div class="nav-container">
+      <a href="#home" class="brand">
+        <img src="logo.png" alt="Manav Seva Medical Logo" class="brand-logo" onerror="this.style.display='none'" />
+        <div class="brand-text">
+          <h1>Manav Seva Medical</h1>
+          <p>માનવ સેવા મેડિકલ • સરગાસણ, ગાંધીનગર</p>
+        </div>
+      </a>
+
+      <button class="menu-btn" id="menuToggle" aria-label="Menu">☰</button>
+
+      <nav>
+        <ul id="navMenu">
+          <li><a href="#home">હોમ</a></li>
+          <li><a href="#savings">બચત & ઓફર</a></li>
+          <li><a href="#medicines">દવાઓ</a></li>
+          <li><a href="#contact">સરનામું & સંપર્ક</a></li>
+          <li>
+            <a href="https://wa.me/919601313766?text=%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87%20Manav%20Seva%20Medical%2C%20%E0%AA%AE%E0%AA%BE%E0%AA%B0%E0%AB%87%20%E0%AA%A6%E0%AA%B5%E0%AA%BE%20%E0%AA%AE%E0%AA%BE%E0%AA%9F%E0%AB%87%20%E0%AA%AA%E0%AB%82%E0%AA%9B%E0%AA%AA%E0%AA%B0%E0%AA%9B%20%E0%AA%95%E0%AA%B0%E0%AA%B5%E0%AB%80%20%E0%AA%9B%E0%AB%87." target="_blank" rel="noopener noreferrer" class="nav-cta">
+              WhatsApp ઓર્ડર
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main id="home" class="hero">
+    <div>
+      <div class="badge-pill">✅ Drug Licensed & GST Registered Store</div>
+      <h2>ગાંધીનગરમાં દવાઓ પર સૌથી વધુ બચત — <span>Manav Seva Medical</span></h2>
+      <p style="color: var(--muted); font-size: 1.02rem;">
+        તમામ પ્રકારની રોજિંદી તેમજ લાંબા ગાળાની બીમારીઓની દવાઓ હવે એકદમ વ્યાજબી અને ડિસ્કાઉન્ટ ભાવે ઉપલબ્ધ છે.
+      </p>
+
+      <div class="discount-highlight">
+        <strong>💊 16% થી 85% સુધીનું ડિસ્કાઉન્ટ!</strong>
+        <p>ડોક્ટરની ચિઠ્ઠી (Prescription) નો ફોટો WhatsApp કરો અને તરત જ તમારી દવાના ભાવ અને બચત જાણો.</p>
+      </div>
+
+      <div class="hero-actions">
+        <a href="https://wa.me/919601313766?text=%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87%2C%20%E0%AA%B9%E0%AB%81%E0%AA%82%20%E0%AA%AE%E0%AA%BE%E0%AA%B0%E0%AA%BE%20%E0%AA%AA%E0%AB%8D%E0%AA%B0%E0%AA%BF%E0%AA%B8%E0%AB%8D%E0%AA%95%E0%AB%8D%E0%AA%B0%E0%AA%BF%E0%AA%AA%E0%AB%8D%E0%AA%B6%E0%AA%A8%E0%AA%A8%E0%AB%8B%20%E0%AA%AB%E0%AB%8B%E0%AA%9F%E0%AB%8B%20%E0%AA%AE%E0%AB%8B%E0%AA%95%E0%AA%B2%E0%AB%81%E0%AA%82%20%E0%AA%9B%E0%AB%81%E0%AA%82%2C%20%E0%AA%A6%E0%AA%B5%E0%AA%BE%E0%AA%A8%E0%AB%8B%20%E0%AA%AD%E0%AA%BE%E0%AA%B5%20%E0%AA%9C%E0%AA%A3%E0%AA%BE%E0%AA%B5%E0%AA%B6%E0%AB%8B." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          📲 WhatsApp પર ચિઠ્ઠી મોકલો
+        </a>
+        <a href="tel:+919601313766" class="btn btn-call">
+          📞 +91 96013 13766
+        </a>
+      </div>
+    </div>
+
+    <!-- Direct Inquiry Form -->
+    <div class="order-card">
+      <h3>દવાનો ભાવ / ઉપલબ્ધતા પૂછો</h3>
+      <p>નીચે વિગત ભરો, સીધો અમારા WhatsApp પર મેસેજ ખુલશે (એકદમ સુરક્ષિત).</p>
+      <form id="waOrderForm" novalidate>
+        <div class="form-group">
+          <label for="custName">તમારું નામ *</label>
+          <input type="text" id="custName" maxlength="60" placeholder="દા.ત. રમેશભાઈ પટેલ" required />
+        </div>
+        <div class="form-group">
+          <label for="custArea">તમારો વિસ્તાર</label>
+          <input type="text" id="custArea" maxlength="80" placeholder="દા.ત. સરગાસણ, કુડાસણ, ગાંધીનગર" />
+        </div>
+        <div class="form-group">
+          <label for="medDetails">દવાનું નામ અથવા વિગત *</label>
+          <textarea id="medDetails" rows="3" maxlength="300" placeholder="દવાનું નામ લખો અથવા આગળ WhatsApp માં ફોટો મોકલો..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-whatsapp" style="width: 100%;">
+          WhatsApp પર વિગત મોકલો ➤
+        </button>
+      </form>
+    </div>
+  </main>
+
+  <!-- Trust Badges -->
+  <section style="padding-top: 10px;">
+    <div class="trust-grid">
+      <div class="trust-box">
+        <div class="icon">🏷️</div>
+        <h4>16% થી 85% છૂટ</h4>
+        <p>દરેક બિલ પર સીધી અને પારદર્શક બચત</p>
+      </div>
+      <div class="trust-box">
+        <div class="icon">🧾</div>
+        <h4>પાક્કું GST બિલ</h4>
+        <p>૧૦૦% અસલી અને લાયસન્સ ધરાવતો સ્ટોર</p>
+      </div>
+      <div class="trust-box">
+        <div class="icon">💊</div>
+        <h4>બધી જ દવાઓ ઉપલબ્ધ</h4>
+        <p>બ્રાન્ડેડ, જનરિક અને સર્જિકલ આઈટમ્સ</p>
+      </div>
+      <div class="trust-box">
+        <div class="icon">🕘</div>
+        <h4>સવારે 9 થી રાત્રે 10</h4>
+        <p>અઠવાડિયાના સાતેય દિવસ સેવા ઉપલબ્ધ</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Real Bill Savings Example -->
+  <section id="savings">
+    <div class="section-header">
+      <h2>જુઓ અમારા ગ્રાહકોની સીધી બચત</h2>
+      <p>Manav Seva Medical ના સાચા બિલ મુજબ ગ્રાહકોને દવાઓ પર કેવી રીતે ફાયદો થાય છે તેનું ઉદાહરણ:</p>
+    </div>
+
+    <div class="bill-card">
+      <div>
+        <span class="badge-pill" style="background:#dcfce7; color:#15803d; border-color:#86efac;">Verified Customer Bill Example</span>
+        <h3 style="font-size:1.45rem; color:var(--text); margin-bottom:10px;">દવાઓના બિલમાં મોટી બચત કરો</h3>
+        <p style="color:var(--muted); margin-bottom:14px;">
+          ખાસ કરીને ડાયાબિટીસ, બીપી, હૃદયરોગ અને દર મહિને ચાલતી દવાઓમાં બહારના પૂરા MRP ભાવ ચૂકવવાને બદલે અમારે ત્યાં <strong>16% થી 85% સુધીના ડિસ્કાઉન્ટ</strong> સાથે પાક્કા બિલથી દવા મેળવો.
+        </p>
+        <a href="https://wa.me/919601313766?text=%E0%AA%AE%E0%AA%BE%E0%AA%B0%E0%AB%87%20%E0%AA%AE%E0%AA%BE%E0%AA%B0%E0%AB%80%20%E0%AA%A6%E0%AA%B5%E0%AA%BE%E0%AA%93%E0%AA%A8%E0%AB%8B%20%E0%AA%A1%E0%AA%BF%E0%AA%B8%E0%AB%8D%E0%AA%95%E0%AA%BE%E0%AA%89%E0%AA%A8%E0%AB%8D%E0%AA%9F%20%E0%AA%AD%E0%AA%BE%E0%AA%B5%20%E0%AA%9C%E0%AA%BE%E0%AA%A3%E0%AA%B5%E0%AB%8B%20%E0%AA%9B%E0%AB%87." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp">
+          તમારી દવાનો ભાવ ચેક કરો
+        </a>
+      </div>
+
+      <div>
+        <table class="bill-table">
+          <thead>
+            <tr>
+              <th>બિલની વિગત (Invoice #1112)</th>
+              <th>રકમ (₹)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>કુલ દવાઓની MRP કિંમત</td>
+              <td>₹ 913.80</td>
+            </tr>
+            <tr>
+              <td>ચૂકવવાની રકમ (Net Payable)</td>
+              <td><strong>₹ 768.00</strong></td>
+            </tr>
+            <tr class="highlight-row">
+              <td>તમારી સીધી બચત (Total Saving)</td>
+              <td>₹ 146.20 બચત!</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Medicine Categories -->
+  <section id="medicines">
+    <div class="section-header">
+      <h2>અમારે ત્યાં ઉપલબ્ધ દવાઓ</h2>
+      <p>માણસોની તમામ બીમારીઓ માટેની દવાઓ અને હેલ્થકેર પ્રોડક્ટ્સ એક જ છત નીચે</p>
+    </div>
+
+    <div class="cat-grid">
+      <div class="cat-card">
+        <h3>🩺 ડાયાબિટીસ અને બીપી</h3>
+        <p>દર મહિને નિયમિત લેવી પડતી ડાયાબિટીસ (Sugar) અને બ્લડ પ્રેશર (BP) ની તમામ કંપનીની દવાઓ ભારે છૂટ સાથે.</p>
+      </div>
+      <div class="cat-card">
+        <h3>❤️ હૃદય, કિડની અને ન્યુરો</h3>
+        <p>હૃદયરોગ, કોલેસ્ટ્રોલ, કિડની, થાઈરોઈડ અને મગજની નસોની સ્પેશિયાલિસ્ટ ડોક્ટરોની તમામ દવાઓ.</p>
+      </div>
+      <div class="cat-card">
+        <h3>💊 જનરિક અને બ્રાન્ડેડ દવાઓ</h3>
+        <p>પ્રખ્યાત ફાર્મા કંપનીઓની બ્રાન્ડેડ તેમજ ઉચ્ચ ગુણવત્તાવાળી જનરિક દવાઓ 16% થી 85% ડિસ્કાઉન્ટમાં.</p>
+      </div>
+      <div class="cat-card">
+        <h3>👶 બાળકો અને મહિલાઓની દવા</h3>
+        <p>બાળકોના સિરપ, ડ્રોપ્સ, વિટામિન્સ, કેલ્શિયમ અને ગાયનેક સંબંધિત તમામ દવાઓ ઉપલબ્ધ.</p>
+      </div>
+      <div class="cat-card">
+        <h3>🧴 ચામડી અને વાળની સંભાળ</h3>
+        <p>સ્કિન સ્પેશિયાલિસ્ટ દ્વારા લખાયેલ ક્રીમ, લોશન, ફેસવોશ અને ડર્મા પ્રોડક્ટ્સ.</p>
+      </div>
+      <div class="cat-card">
+        <h3>🩹 સર્જિકલ અને હેલ્થ આઈટમ્સ</h3>
+        <p>બીપી મશીન, ગ્લુકોમીટર, નેબ્યુલાઈઝર, પાટા-પીંડી અને રોજિંદા હેલ્થ સપ્લિમેન્ટ્સ.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Instagram & Videos Banner -->
+  <section>
+    <div class="social-banner">
+      <div>
+        <h3>🎥 દવાઓની માહિતી અને ઓફર વિડીયો જુઓ</h3>
+        <p>અમારા 3,500+ પરિવાર સાથે જોડાઓ — દવાઓની સાચી સમજ અને નવી ઓફર્સ માટે Instagram પર ફોલો કરો.</p>
+      </div>
+      <a href="https://www.instagram.com/manavsevamedical/" target="_blank" rel="noopener noreferrer" class="btn-insta">
+        📸 @manavsevamedical જુઓ
+      </a>
+    </div>
+  </section>
+
+  <!-- Contact & Location -->
+  <section id="contact">
+    <div class="section-header">
+      <h2>અમારું સરનામું અને સંપર્ક</h2>
+      <p>સરગાસણ, ગાંધીનગર ખાતે અમારા સ્ટોરની મુલાકાત લો અથવા ફોન/WhatsApp દ્વારા સંપર્ક કરો</p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="info-box">
+        <div class="info-item">
+          <strong>🏥 સ્ટોરનું નામ</strong>
+          <p>Manav Seva Medical, Sargasan</p>
+        </div>
+        <div class="info-item">
+          <strong>📍 સરનામું (Address)</strong>
+          <p>D6, Sahajanand Sarjan, Sargasan, Gandhinagar, Gujarat 382421, India</p>
+        </div>
+        <div class="info-item">
+          <strong>📞 ફોન અને WhatsApp</strong>
+          <p><a href="tel:+919601313766">+91 96013 13766</a></p>
+        </div>
+        <div class="info-item">
+          <strong>✉️ ઈમેલ (Email)</strong>
+          <p><a href="mailto:manavseva650@gmail.com">manavseva650@gmail.com</a></p>
+        </div>
+        <div class="info-item">
+          <strong>🕘 ખુલવાનો સમય</strong>
+          <p>દરરોજ સવારે 9:00 AM થી રાત્રે 10:00 PM સુધી</p>
+        </div>
+      </div>
+
+      <div class="map-box">
+        <iframe
+          title="Manav Seva Medical Sargasan Location"
+          src="https://www.google.com/maps?q=Sahajanand+Sarjan,+Sargasan,+Gandhinagar,+Gujarat+382421&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Floating WhatsApp -->
+  <a href="https://wa.me/919601313766?text=%E0%AA%A8%E0%AA%AE%E0%AA%B8%E0%AB%8D%E0%AA%A4%E0%AB%87%20Manav%20Seva%20Medical%2C%20%E0%AA%AE%E0%AA%BE%E0%AA%B0%E0%AB%87%20%E0%AA%A6%E0%AA%B5%E0%AA%BE%20%E0%AA%AE%E0%AA%82%E0%AA%97%E0%AA%BE%E0%AA%B5%E0%AA%B5%E0%AB%80%20%E0%AA%9B%E0%AB%87." target="_blank" rel="noopener noreferrer" class="floating-wa">
+    💬 WhatsApp ઓર્ડર
+  </a>
+
+  <!-- Footer -->
+  <footer>
+    <p><strong>Manav Seva Medical, Sargasan</strong> — D6, Sahajanand Sarjan, Sargasan, Gandhinagar - 382421</p>
+    <p style="margin-top: 6px; font-size: 0.82rem; opacity: 0.8;">
+      © 2026 Manav Seva Medical. All Rights Reserved.
+    </p>
+  </footer>
+
+  <!-- Safe JavaScript -->
+  <script>
+    (function () {
+      "use strict";
+
+      // Mobile Menu Toggle
+      const menuToggle = document.getElementById("menuToggle");
+      const navMenu = document.getElementById("navMenu");
+
+      if (menuToggle && navMenu) {
+        menuToggle.addEventListener("click", function () {
+          navMenu.classList.toggle("active");
+        });
+
+        navMenu.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            navMenu.classList.remove("active");
+          });
+        });
+      }
+
+      // Input Sanitization Helper (Prevents HTML/Script Injection)
+      function sanitizeInput(str) {
+        return String(str)
+          .replace(/[<>]/g, "")
+          .replace(/javascript:/gi, "")
+          .trim();
+      }
+
+      // WhatsApp Order Form Handler
+      const waForm = document.getElementById("waOrderForm");
+      if (waForm) {
+        waForm.addEventListener("submit", function (e) {
+          e.preventDefault();
+
+          const name = sanitizeInput(document.getElementById("custName").value);
+          const area = sanitizeInput(document.getElementById("custArea").value);
+          const med = sanitizeInput(document.getElementById("medDetails").value);
+
+          if (!name || !med) {
+            alert("કૃપા કરીને તમારું નામ અને દવાની વિગત લખો.");
+            return;
+          }
+
+          const message =
+            "નમસ્તે Manav Seva Medical,\n" +
+            "• નામ: " + name + "\n" +
+            (area ? "• વિસ્તાર: " + area + "\n" : "") +
+            "• દવાની વિગત: " + med + "\n" +
+            "કૃપા કરીને ભાવ અને ડિસ્કાઉન્ટ જણાવશો.";
+
+          const waUrl = "https://wa.me/919601313766?text=" + encodeURIComponent(message);
+          window.open(waUrl, "_blank", "noopener,noreferrer");
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
